@@ -3,23 +3,70 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NEXORA Store</title>
+<title>NEXORA | Telegram Growth Store</title>
 <style>
-body{margin:0;background:#090d18;color:white;font-family:Arial;text-align:center;padding:35px 18px}
-.card{max-width:420px;margin:35px auto;background:#151d30;padding:25px;border-radius:18px}
-h1{color:#65aaff;font-size:38px}
-p{color:#b9c5d8}
-button{background:#2878ed;color:white;border:0;padding:14px 25px;border-radius:10px;font-size:16px}
+*{box-sizing:border-box}
+body{margin:0;background:#080b14;color:#fff;font-family:Arial,sans-serif;padding:25px 16px}
+.container{max-width:850px;margin:auto}
+header{text-align:center;padding:35px 0}
+.logo{font-size:38px;font-weight:900;letter-spacing:7px;color:#8b9cff}
+.sub{color:#9ba3b7;margin-top:12px}
+h2{text-align:center;margin:35px 0 20px}
+.packages{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.card{background:#121829;border:1px solid #29334d;border-radius:16px;padding:24px;text-align:center}
+.card h3{font-size:23px;margin:5px}
+.price{font-size:30px;font-weight:bold;margin:20px 0;color:#9baaff}
+.card p{color:#b6bfd1;line-height:1.7}
+button{border:0;border-radius:9px;padding:13px 20px;background:#7187ff;color:white;font-weight:bold;font-size:15px;width:100%;margin-top:15px}
+.custom{margin-top:25px;text-align:center;background:#121829;padding:25px;border-radius:16px}
+footer{text-align:center;color:#747e94;margin-top:45px;font-size:13px}
 </style>
 </head>
 <body>
-<h1>NEXORA</h1>
-<p>Telegram Growth Store</p>
+<div class="container">
+<header>
+<div class="logo">NEXORA</div>
+<div class="sub">Telegram Growth & Marketing</div>
+</header>
+
+<h2>Choose Your Package</h2>
+
+<div class="packages">
 <div class="card">
-<h2>Membership Packages</h2>
-<p>Choose your growth package</p>
-<button onclick="window.open('https://t.me/nexora_on_duty_bot','_blank')">Open Telegram Bot</button>
+<h3>Starter</h3>
+<div class="price">$10</div>
+<p>Basic channel growth<br>Targeted audience<br>Simple support</p>
+<button onclick="order('Starter')">Order Now</button>
 </div>
-<p>Targeted Audience Growth | Channel Development</p>
+
+<div class="card">
+<h3>Growth</h3>
+<div class="price">$25</div>
+<p>Advanced growth strategy<br>Audience targeting<br>Priority support</p>
+<button onclick="order('Growth')">Order Now</button>
+</div>
+
+<div class="card">
+<h3>Business</h3>
+<div class="price">$50</div>
+<p>Business growth plan<br>Marketing strategy<br>Priority assistance</p>
+<button onclick="order('Business')">Order Now</button>
+</div>
+</div>
+
+<div class="custom">
+<h2>Custom Package</h2>
+<p>Need a different plan? Contact our team.</p>
+<button onclick="order('Custom Package')">Contact Us</button>
+</div>
+
+<footer>© 2026 NEXORA. All rights reserved.</footer>
+</div>
+
+<script>
+function order(pkg){
+window.location.href="https://t.me/nexora_on_duty_bot?start="+encodeURIComponent(pkg);
+}
+</script>
 </body>
-</html>Update NEXORA store
+</html>
